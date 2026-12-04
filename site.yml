@@ -51,6 +51,21 @@ news:
   - {date: "July 2023", text: "Two papers accepted at ICCV'23."}
 
 publications:
+  - id: avm
+    image: avm.png
+    highlight: true
+    url: "https://autoregressive-view-model.github.io/main.html"
+    title: "Autoregressive View Model"
+    authors: 'Jensen Zhou, Samuel Rota Bulo, <strong>Denis Rozumny</strong>, Duncan Zauss, Peter Hedman, Nikhil Keetha, Philip Torr, Christian Rupprecht, Andrea Vedaldi, Peter Kontschieder'
+    venue: arxiv
+    year: 2026
+    links:
+      - {text: arxiv, href: "https://arxiv.org/html/2611.23417"}
+      - {text: paper, href: "https://arxiv.org/pdf/2611.23417"}
+      - {text: website, href: "https://autoregressive-view-model.github.io/main.html/"}
+      - {text: HF, href: "https://huggingface.co/papers/2611.23417"}
+    abstract: "We present the Autoregressive View Model (AVM), which generates a scene as a stream of views without constructing an explicit 3D representation. Through a unified in-context interface, AVM conditions on images or videos to generate short clips along a requested camera path."
+
   - id: pager
     image: pager.jpg
     highlight: true
@@ -74,7 +89,7 @@ publications:
     authors: 'Vladimir Yugay, <strong>Denis Rozumny</strong>, Theo Gevers, Elias Vansteenkiste, Martin R. Oswald, Diogo Luvizon'
     venue: NeurIPS
     year: 2026
-    links: 
+    links:
       - {text: arxiv, href: "https://rozumden.github.io/"}
     abstract: "We present StereoSplat, a feed-forward 3D Gaussian Splatting architecture designed explicitly for stereo videos to achieve reliable, metric-scale novel-view synthesis."
 
@@ -91,7 +106,7 @@ publications:
       - {text: paper, href: "https://arxiv.org/abs/2604.04874"}
       - {text: arxiv, href: "https://arxiv.org/abs/2604.04874"}
     abstract: "We present Free-Range Gaussians, a multi-view reconstruction method that predicts non-pixel, non-voxel-aligned 3D Gaussians from as few as four images."
- 
+
   - id: map-det3d
     image: mapdet3d.png
     highlight: false
@@ -102,7 +117,7 @@ publications:
     year: 2026
     links:
       - {text: website, href: "https://royyang0714.github.io/Map-Det3D/"}
-      - {text: GitHub, href: "https://github.com/cvg/Map-Det3D"}      
+      - {text: GitHub, href: "https://github.com/cvg/Map-Det3D"}
       - {text: arxiv, href: "https://arxiv.org/abs/2608.12179"}
     abstract: "We propose Map-Det3D, an online multi-view 3D object detection model that brings detection directly into a 3D space reconstructed from RGB."
 
